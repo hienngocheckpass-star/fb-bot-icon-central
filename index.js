@@ -68,4 +68,4 @@ async function sendMessage(psid, response) {
   });
 }
 
-app.listen(3000, () => console.log("Bot đang chạy..."));
+app.listen(process.env.PORT || 3000, () => console.log("Bot đang chạy..."));
